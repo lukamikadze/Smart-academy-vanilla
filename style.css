@@ -1,0 +1,15 @@
+header {
+  background-color: aqua;
+}
+.title{
+  color: rgb(21, 13, 133);
+
+}
+
+input:hover{
+  background-color: rgb(177, 25, 25);
+}
+
+li :first-child{
+  color: white  ;
+}
